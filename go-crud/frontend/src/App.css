@@ -1,0 +1,85 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  text-align: left;
+}
+
+h1 {
+  margin: 0;
+}
+
+.subtitle,
+.muted {
+  color: #888;
+}
+
+.card {
+  border: 1px solid #8884;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #8886;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+}
+
+.actions,
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #00add8; /* Go blue */
+  color: #fff;
+}
+
+button.secondary {
+  background: #8883;
+  color: inherit;
+}
+
+button.danger {
+  background: #d9363e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  border-bottom: 1px solid #8883;
+  vertical-align: top;
+}
+
+.error {
+  color: #d9363e;
+  margin-top: 16px;
+}
