@@ -47,3 +47,7 @@ npm run dev
 ```
 
 Use `go-login` in place of `go-crud` for the login example.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)

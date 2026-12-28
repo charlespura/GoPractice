@@ -115,7 +115,12 @@ function App() {
       </section>
 
       <footer className="footer">
-        <div className="wrap">GoPractice · example projects for learning Go with React</div>
+        <div className="wrap">
+          GoPractice · example projects for learning Go with React
+          <p>
+            Built by <a href="https://charlespuraportfolio.vercel.app" target="_blank" rel="noopener">Charles Pura</a> · <a href="https://github.com/charlespura" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
       </footer>
     </>
   )
